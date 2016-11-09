@@ -1,0 +1,1 @@
+© Brown University Library, Department of Judaic Studies
