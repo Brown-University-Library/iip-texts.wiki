@@ -2,7 +2,9 @@
 
 Starting in November 2016 IIP is moving into a phase of more intense development, focussing primarily on rewriting the search results interface, integrating the static pages with the dynamic search portion of the site, and providing editing infrastructure that will make it easier to generate Epidoc files that are self contained, and therefore archival.  
 
-## User story 1: Editing Static Pages
+## User Stories
+
+### User story 1: Editing Static Pages
 As researchers who maintain this site, the PI and his graduate students/postdocs want to be able to easily edit the static "About" pages on the site. 
 
 * They are able to edit in md.
@@ -10,22 +12,22 @@ As researchers who maintain this site, the PI and his graduate students/postdocs
 * They can link new pages in by creating links in the text.
 * If they need a page added as a menu item, this would have to be done in the django web interface.
 
-## User Story 2: Viewing Search results
+### User Story 2: Viewing Search results
 As users of this site (mostly people who read Hebrew, Greek and Latin), I would like to have a cleaner experience when presented with a list of search results. 
 
 * The formatting of the results, especially of the transcribed text should be accurate. 
 * The user should see a single list of search results. 
 * The search results page should have a visible URL that can be used to recreate the search.
 
-## User Story 3: Editing and uploading IIP inscriptions
+### User Story 3: Managing IIP inscriptions
 As the encoding  manager for IIP, I need to be able to manage finished work in a version control system and trigger indexing for new and old inscriptions
 
-* The version control system needs to be easy to access for contributors who are at Brown and also outside.
+* The version control system needs to be easy to access for contributors who are at Brown and also outside. (Ideally move to git from svn)
 * There should be a script that indexes new inscriptions
 * There should be a trigger that re-indexes edited inscriptions and doesn't change their proofreading status.
 * As the proofreader for IIP, I need to be able to see which inscriptions need proofreading, then change to "Approved" or "Needs Work" as appropriate. 
 
-## User Story 4: Archiving IIP inscriptions
+### User Story 4: Archiving IIP inscriptions
 As the IIP PI, I need to archive the corpus in the Brown Digital Repository so that it will be accessible, re-usable and preserved for the future. I also want to periodically add to or edit the corpus in light of new inscriptions or new information/errors.
 
 * Develop process for creating archival versions of the files that have no external dependencies
@@ -34,4 +36,36 @@ As the IIP PI, I need to archive the corpus in the Brown Digital Repository so t
 * Develop process for replacing inscriptions that have had to be udpated on a regular basis (every 6 months?)
 * Decide if and how to handle formatting for display in BDR or whether that is appropriate
 
-## User Story 5: 
+### User Story 5: Controlled Vocabularies in Oxygen
+As an IIP maintainer, I want to have a mechanism in Oxygen that allows encoders to pull controlled values from an external file without relying on the XML xi:include mechanism. I want to be able to edit the file without having to interact with the code repo, but preferably the data repo. I would like that file to function as a thesaurus. 
+
+* Figure out how to use Oxygen lookup plugin (<https://github.com/BCDH/TEI-Completer>) and install in IIP framework
+* Develop thesaurus or other controlled vocabulary file which will either live in the data repo or be web accessible
+* Make sure that there is a script so that files can be batch updated if the controlled vocabulary changes
+* Make sure that the thesaurus/vocabulary is archived properly
+* Possibly use a simple file in order to make this work and develop thesaurus over time
+
+### User Story 6: Images in IIP
+As the IIP PI and also as an IIP user, I would like to incorporate images into the display of an inscription.
+
+* Thumbnail view available when inscription appears in list of search results
+* Full image displayed with full inscription display
+* Image information encoded in XML file
+
+### User Story 7: Maps in IIP
+As the IIP PI and also as an IIP user, I would like to have visual geographic information about the inscriptions, and to be able to use a geographic interface to explore and browse them.
+
+* Display thumbnail with map of the area and little dot for each full inscription display
+* Reincorporate the D3.js geographic interface that Dan Sheibler built, but rework it. 
+
+## Current architecture
+
+IIP is currently built in using a Django platform, XML source files and a Solr index. The static "about" pages reside on a separate server, and are simple HTML pages. 
+
+The source texts are encoded in XML using the Epidoc customization of the TEI schema [<https://sourceforge.net/p/epidoc/wiki/Home/>]. They currently use an external file to store values for controlled vocabularies and rely on a Zotero bibliography for citations [<https://www.zotero.org/iip/items>].  
+The source texts are indexed using Solr so that their metadata which is in the teiHeader are available to serve as search criteria and facets. The full text is also indexed.  
+**ACTION:** The Solr schema currently resides within the Django universe. It should reside in the git data repo.
+
+The site is built using Django, with static pages provided by the Django database as CMS (this isn't happening yet). Django has a few pages for  managing search and retrieval of the inscriptions: 
+ 
+
