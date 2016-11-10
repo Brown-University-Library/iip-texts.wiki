@@ -26,4 +26,12 @@ As the encoding  manager for IIP, I need to be able to manage finished work in a
 * As the proofreader for IIP, I need to be able to see which inscriptions need proofreading, then change to "Approved" or "Needs Work" as appropriate. 
 
 ## User Story 4: Archiving IIP inscriptions
-A
+As the IIP PI, I need to archive the corpus in the Brown Digital Repository so that it will be accessible, re-usable and preserved for the future. I also want to periodically add to or edit the corpus in light of new inscriptions or new information/errors.
+
+* Develop process for creating archival versions of the files that have no external dependencies
+* Develop scripts for ingesting Epidoc files into the BDR. Possibly use teiHeader metadata
+* Develop process for ingesting new inscriptions on a regular basis (every 6 months?)
+* Develop process for replacing inscriptions that have had to be udpated on a regular basis (every 6 months?)
+* Decide if and how to handle formatting for display in BDR or whether that is appropriate
+
+## User Story 5: 
