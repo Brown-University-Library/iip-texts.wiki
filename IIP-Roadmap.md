@@ -111,10 +111,14 @@ As the IIP PI and also as an IIP user, I would like to have visual geographic in
 
 IIP is currently built in on a Django platform, from XML source files, using a Solr index. The static "About" pages reside on a separate server, and are simple HTML pages. 
 
+### Source texts
 The source texts are encoded in XML using the Epidoc customization of the TEI schema [<https://sourceforge.net/p/epidoc/wiki/Home/>]. They currently use an external file to store values for controlled vocabularies and rely on a Zotero bibliography for citations [<https://www.zotero.org/iip/items>].  
+
+### Solr index
 The source texts are indexed using Solr. The `<teiHeader>` metadata is extracted and provides search criteria and facets. All search field and facets reflect live data derived from the source files, so it is not necessary to maintain separate lists. The full text is also indexed.  
 **ACTION:** The Solr schema currently resides within the Django universe. It should reside in the git data repo.
 
+### Django platform
 The search/result part of the site is built in Django and resides on `worf.services.brown.edu`. The static "about" pages reside on `pcdscit.services.brown.edu`. We would prefer to work in a unified environment with static pages provided by the Django database as CMS (see above). The Django site essentially consists of 3 pages: 
 * the search page
 * the results list pages
