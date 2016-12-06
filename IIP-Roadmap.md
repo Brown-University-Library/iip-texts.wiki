@@ -24,6 +24,7 @@ Assuming we used the existing Django installation to serve and edit static pages
 * Move existing content into Django CMS: _1 hour_ (EM)
 
 Total: about 6 hours, 3-4 afternoons, plus time for a lot of decisions to be made and meetings to be had.
+**This feature is being worked on on the spring that began on Dec. 5. **
 
 __Estimate: 2-3 weeks. Mid-Late December.__
 
@@ -38,7 +39,7 @@ As users of this site (mostly people who read Hebrew, Greek and Latin), we would
 
 *People:* Carlos, Birkin
 
-already partly in progress
+**Already partly in progress**
 
 * Re-design and re-do results list: _3+ hours, depending on design choices and roadblocks along the way_
 * Replace existing display code with CETEIcean library + stylesheet: _2 hours_
@@ -62,15 +63,15 @@ As the encoding  manager for IIP, I need to be able to manage finished work in a
 
 *People:* Birkin, Carlos, Elli, (Joseph/Ben for brainstorming)
 
-There's a lot of decisions to make design- and deployment-wise here, but this is the first thing we need to do to be able to accomplish a lot of these other stories, so it will likely be the first thing done in January, or concurrently with the other projects this fall.
+There's a lot of decisions to make design- and deployment-wise here, but this is the first thing we need to do to be able to accomplish a lot of these other stories, so it will likely be the first thing done in January, or concurrently with the other projects this fall. **Sprint starting Dec. 5: come up with plan for implementing this feature**
 
 ### User Story 4: Archiving IIP inscriptions
 As the IIP PI, I need to archive the corpus in the Brown Digital Repository so that it will be accessible, re-usable and preserved for the future. I also want to periodically add to or edit the corpus in light of new inscriptions or new information/errors.
 
 * Develop process for creating archival versions of the files that have no external dependencies
 * Develop scripts for ingesting Epidoc files into the BDR. Possibly use teiHeader metadata
-* Develop process for ingesting new inscriptions on a regular basis (every 6 months?)
-* Develop process for replacing inscriptions that have had to be udpated on a regular basis (every 6 months?)
+* Develop policy for ingesting new inscriptions on a regular basis (every 6 months?)
+* Develop policy for replacing inscriptions that have had to be udpated on a regular basis (every 6 months?)
 * Decide if and how to handle formatting for display in BDR or whether that is appropriate
 
 #### Steps to Take
@@ -78,6 +79,8 @@ As the IIP PI, I need to archive the corpus in the Brown Digital Repository so t
 *People:* Joseph, Ann, Elli, Andrew?,
 
 Each of these is probably its own entire project, that require meetings and decisions before they can be timelined.
+* Joseph suggests that the publication and updating be handled by creating tagged git release branch at agreed  upon intervals. 
+* EM tells Joseph/Ben what features she wants from the teiHeader to be indexed.  Note that Carlos already indexes all of this and more, could take advantage of what he's already done.
 
 ### User Story 5: Controlled Vocabularies in Oxygen
 As an IIP maintainer, I want to have a mechanism in Oxygen that allows encoders to pull controlled values from an external file without relying on the XML xi:include mechanism. I want to be able to edit the file without having to interact with the code repo, but preferably the data repo. I would like that file to function as a thesaurus. 
