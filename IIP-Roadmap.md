@@ -33,7 +33,8 @@ As users of this site (mostly people who read Hebrew, Greek and Latin), we would
 
 * The formatting of the results, especially of the transcribed text should be accurate. 
 * The user should see a single list of search results. 
-* The search results page should have a visible URL that can be used to recreate the search.
+* The search results page should have a visible URL that can be used to recreate the search. DONE
+
 
 #### Steps to Take
 
@@ -44,6 +45,7 @@ As users of this site (mostly people who read Hebrew, Greek and Latin), we would
 * Re-design and re-do results list: _3+ hours, depending on design choices and roadblocks along the way_
 * Replace existing display code with CETEIcean library + stylesheet: _2 hours_
 * Urls should already be bookmark-able, decide if improvements to be made: _0-1 hour_
+* Data cleanup after new formatting is deployed to dev. Site will not look good until that is done, in order to move to production (Carlos, Elli and Gaia)
 * Proofread and spotcheck extensively 
 
 Total: 5-6 hours, 3-4 afternoons.
@@ -63,7 +65,7 @@ As the encoding  manager for IIP, I need to be able to manage finished work in a
 
 *People:* Birkin, Carlos, Elli, (Joseph/Ben for brainstorming)
 
-There's a lot of decisions to make design- and deployment-wise here, but this is the first thing we need to do to be able to accomplish a lot of these other stories, so it will likely be the first thing done in January, or concurrently with the other projects this fall. **Sprint starting Dec. 5: come up with plan for implementing this feature**
+There are a lot of decisions to make design- and deployment-wise here, but this is the first thing we need to do to be able to accomplish a lot of these other stories, so it will likely be the first thing done in January, or concurrently with the other projects this fall. **Sprint starting Dec. 5: come up with plan for implementing this feature**
 
 ### User Story 4: Archiving IIP inscriptions
 As the IIP PI, I need to archive the corpus in the Brown Digital Repository so that it will be accessible, re-usable and preserved for the future. I also want to periodically add to or edit the corpus in light of new inscriptions or new information/errors.
