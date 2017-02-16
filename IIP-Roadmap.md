@@ -4,7 +4,7 @@ Starting in November 2016 IIP is moving into a phase of more intense development
 
 ## User Stories
 
-### User story 1: Editing Static Pages
+### User story 1: Editing Static Pages **DONE**
 
 As researchers who maintain this site, the PI and his graduate students/postdocs want to be able to easily edit the static "About" pages on the site. 
 
