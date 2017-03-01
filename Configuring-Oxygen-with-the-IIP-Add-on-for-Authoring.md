@@ -1,6 +1,6 @@
 
 ```
-Note: for now, we have to use oXygen v. 16. This may change within a week.
+Note: for now, we have to use oXygen v. 16. This may change within a week. Download that version from [https://www.oxygenxml.com/xml_editor/software_archive_editor.html]
 ```
 
 1. In oXygen, open the “Options” dropdown menu and click on “Preferences.”
