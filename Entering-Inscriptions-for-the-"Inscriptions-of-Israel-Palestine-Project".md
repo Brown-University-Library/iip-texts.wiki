@@ -295,7 +295,7 @@ entered. Follow these steps to do so:
 
 3.  If we do not have record for that citation, go back to the
     Bibliography page and click the “Add Citation” link. **The username
-    is: iip, the password: Maximian**. Then follow instructions to add a
+    is: iip, the password: xxxxx**. Then follow instructions to add a
     new citation. Remember to record the “Loc. In Archive” value which
     is automatically generated.
 
