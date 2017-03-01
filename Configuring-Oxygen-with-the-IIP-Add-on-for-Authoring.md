@@ -1,4 +1,3 @@
-# Configuring oXygen to Employ USEP’s newest schema and template
 
 ```
 Note: for now, we have to use oXygen v. 16. This may change within a week.
