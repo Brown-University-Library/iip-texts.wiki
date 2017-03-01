@@ -7,7 +7,7 @@ Note: for now, we have to use oXygen v. 16. This may change within a week. Downl
 1. Under preferences, click on “Add-ons.”
 1. Click “Add,” and when prompted input the following URL:
 
-`http://cds.library.brown.edu/projects/usepigraphy/usep-oxygen/usep_addon_site.xml`.
+`http://cds.library.brown.edu/projects/iip/oxygen-addons/iip-authoring.xml`.
 
 Click OK when finished.
 1. Open the “Help” dropdown menu, and go to “Install New Add-ons.” Once that is open,
