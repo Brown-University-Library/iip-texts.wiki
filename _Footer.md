@@ -1,1 +1,1 @@
-© Brown University Library, Department of Judaic Studies
+© Brown University Library, Program in Judaic Studies
