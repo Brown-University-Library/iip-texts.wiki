@@ -26,8 +26,8 @@ any of the underlying tags. To do this, click on the tags icon (the
 second icon from the left on the icon bar; with thick arrows), hold
 down, and select “No Tags” from the popup that appears.\
 ![oxygen arrows](https://github.com/Brown-University-Library/iip-texts/blob/master/wiki_media/image1.png){width="0.5416666666666666in"
-height="0.5972222222222222in"} Tags Icon \[Select “No
-Tags”\]![](https://github.com/Brown-University-Library/iip-texts/blob/master/wiki_media//image2.png)
+height="0.5972222222222222in"} ![](https://github.com/Brown-University-Library/iip-texts/blob/master/wiki_media//image2.png)
+
 Tags Icon \[Select “No Tags”\]{width="1.68125in"
 height="1.1558595800524933in"}
 
