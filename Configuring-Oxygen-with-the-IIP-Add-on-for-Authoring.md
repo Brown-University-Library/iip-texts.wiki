@@ -6,7 +6,8 @@ Note: for now, we have to use oXygen v. 16. This may change within a week. Downl
 
 1. In Oxygen, open the “Help” dropdown menu, and go to “Install New Add-ons.” Once that is open, paste this URL into the box called "Show add-ons from:"  
 `http://cds.library.brown.edu/projects/iip/oxygen-addons/iip-authoring.xml`
-highlight “Inscriptions of Israel/Palestine Encoding Forms” and then click Install.
+
+Highlight “Inscriptions of Israel/Palestine Encoding Forms” and then click Install.
 
 1. Click through the licensing; you will be prompted to restart oXygen for the installation to be completed.
 
