@@ -24,12 +24,9 @@ At the top of the Author screen, you will see a variety of icons. You
 will be able to work most easily if you set the interface to not display
 any of the underlying tags. To do this, click on the tags icon (the
 second icon from the left on the icon bar; with thick arrows), hold
-down, and select “No Tags” from the popup that appears.\
-![oxygen arrows](https://github.com/Brown-University-Library/iip-texts/blob/master/wiki_media/image1.png){width="0.5416666666666666in"
-height="0.5972222222222222in"} ![](https://github.com/Brown-University-Library/iip-texts/blob/master/wiki_media//image2.png)
+down, and select “No Tags” ( ![oxygen arrows](https://github.com/Brown-University-Library/iip-texts/blob/master/wiki_media/image1.png) )from the menu that appears.
 
-Tags Icon \[Select “No Tags”\]{width="1.68125in"
-height="1.1558595800524933in"}
+ ![Tags Menu](https://github.com/Brown-University-Library/iip-texts/blob/master/wiki_media//image2.png)
 
 You are now ready to begin editing.
 
@@ -50,15 +47,13 @@ information on entering texts in rtl, see below.
     with leading zeros if necessary. Example: zoor was used for Zoora,
     and 0002 would indicate inscription number 2 – zoor0002 is the
     machine readable ID. It will also be the file name
-    (zoor0002.xml)![](https://github.com/Brown-University-Library/iip-texts/blob/master/wiki_media/image3.png){width="5.017115048118985in"
-    height="0.475in"}
+    (zoor0002.xml)![](https://github.com/Brown-University-Library/iip-texts/blob/master/wiki_media/image3.png)
 
 2.  Enter the Display ID in the Identifiers box. The display ID is the
     more human readable version of the machine readable ID. **Capitalize
     the first letter, and put a space between the place and the
-    number**. Ex. Zoor 0002 .\
-    ![](https://github.com/Brown-University-Library/iip-texts/blob/master/wiki_media/image4.png){width="5.05625in"
-    height="0.5366415135608049in"}
+    number**. Ex. Zoor 0002 .
+    ![](https://github.com/Brown-University-Library/iip-texts/blob/master/wiki_media/image4.png)
 
 **<span style="font-variant:small-caps;">Summary Box</span>**
 
@@ -264,10 +259,9 @@ available, include it.
 This provides an internal history of who did what to the inscription.
 Each entry creates a new &lt;revisionDesc&gt; section. Add some brief
 info indicating what you changed, or that you created the file. You can
-add more lines to the revision log by clicking the “Add Change” button.\
-\
-![](https://github.com/Brown-University-Library/iip-texts/blob/master/wiki_media/image5.png){width="4.4094903762029745in"
-height="0.8175929571303587in"}
+add more lines to the revision log by clicking the “Add Change” button.
+
+![](https://github.com/Brown-University-Library/iip-texts/blob/master/wiki_media/image5.png)
 
 **<span style="font-variant:small-caps;">Images</span>**
 
