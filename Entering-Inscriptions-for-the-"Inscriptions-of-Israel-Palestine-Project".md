@@ -50,14 +50,14 @@ information on entering texts in rtl, see below.
     with leading zeros if necessary. Example: zoor was used for Zoora,
     and 0002 would indicate inscription number 2 – zoor0002 is the
     machine readable ID. It will also be the file name
-    (zoor0002.xml)![](media/image3.png){width="5.017115048118985in"
+    (zoor0002.xml)![](https://github.com/Brown-University-Library/iip-texts/blob/master/wiki_media/image3.png){width="5.017115048118985in"
     height="0.475in"}
 
 2.  Enter the Display ID in the Identifiers box. The display ID is the
     more human readable version of the machine readable ID. **Capitalize
     the first letter, and put a space between the place and the
     number**. Ex. Zoor 0002 .\
-    ![](media/image4.png){width="5.05625in"
+    ![](https://github.com/Brown-University-Library/iip-texts/blob/master/wiki_media/image4.png){width="5.05625in"
     height="0.5366415135608049in"}
 
 **<span style="font-variant:small-caps;">Summary Box</span>**
@@ -266,7 +266,7 @@ Each entry creates a new &lt;revisionDesc&gt; section. Add some brief
 info indicating what you changed, or that you created the file. You can
 add more lines to the revision log by clicking the “Add Change” button.\
 \
-![](media/image5.png){width="4.4094903762029745in"
+![](https://github.com/Brown-University-Library/iip-texts/blob/master/wiki_media/image5.png){width="4.4094903762029745in"
 height="0.8175929571303587in"}
 
 **<span style="font-variant:small-caps;">Images</span>**
