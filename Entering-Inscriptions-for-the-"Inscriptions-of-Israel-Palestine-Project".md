@@ -483,7 +483,8 @@ convenience, here they are again:
     columns, there is a simple tag to render the columns correctly.
 
     Type the text in the order in which it is read; for example, an
-    inscription whose columns are read horizontally looks as follows:|
+    inscription whose columns are read horizontally looks as follows:
+|
     Thus shall be done  Whom the King  | To the man  Wishes to honor.
     |"Thus shall be done to the man whom the King wishes to honor." In
     XML, this inscription would be tagged as:&lt;p&gt;Thus shall be
