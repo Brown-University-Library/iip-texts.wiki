@@ -10,6 +10,21 @@ This is finished and has gone live. Some remaining things are:
 * Data cleanup after new formatting is deployed to dev. Site will not look good until that is done, in order to move to production (Carlos, Elli and Gaia)
 * Proofread and spotcheck extensively 
 
+### User Story 5: Controlled Vocabularies in Oxygen
+As an IIP maintainer, I want to have a mechanism in Oxygen that allows encoders to pull controlled values from an external file without relying on the XML xi:include mechanism. I want to be able to edit the file without having to interact with the code repo, but preferably the data repo. I would like that file to function as a thesaurus. 
+
+* Figure out how to use Oxygen lookup plugin (<https://github.com/BCDH/TEI-Completer>) and install in IIP framework
+* Develop thesaurus or other controlled vocabulary file which will either live in the data repo or be web accessible
+* Make sure that there is a script so that files can be batch updated if the controlled vocabulary changes
+* Make sure that the thesaurus/vocabulary is archived properly
+* Possibly use a simple file in order to make this work and develop thesaurus over time
+
+#### Steps to Take
+
+*People:* Carlos, Elli
+
+The TEI-Completer plugin is straightforward enough, so once our data/resources are all in github, it shouldn't be too much trouble to integrate them. Batch updating files probably warrants its own story.
+
 ### User Story 4: Archiving IIP inscriptions
 As the IIP PI, I need to archive the corpus in the Brown Digital Repository so that it will be accessible, re-usable and preserved for the future. I also want to periodically add to or edit the corpus in light of new inscriptions or new information/errors.
 
@@ -89,22 +104,6 @@ As the encoding  manager for IIP, I need to be able to manage finished work in a
 *People:* Birkin, Carlos, Elli, (Joseph/Ben for brainstorming)
 
 There are a lot of decisions to make design- and deployment-wise here, but this is the first thing we need to do to be able to accomplish a lot of these other stories, so it will likely be the first thing done in January, or concurrently with the other projects this fall. **Sprint starting Dec. 5: come up with plan for implementing this feature**
-
-
-### User Story 5: Controlled Vocabularies in Oxygen
-As an IIP maintainer, I want to have a mechanism in Oxygen that allows encoders to pull controlled values from an external file without relying on the XML xi:include mechanism. I want to be able to edit the file without having to interact with the code repo, but preferably the data repo. I would like that file to function as a thesaurus. 
-
-* Figure out how to use Oxygen lookup plugin (<https://github.com/BCDH/TEI-Completer>) and install in IIP framework
-* Develop thesaurus or other controlled vocabulary file which will either live in the data repo or be web accessible
-* Make sure that there is a script so that files can be batch updated if the controlled vocabulary changes
-* Make sure that the thesaurus/vocabulary is archived properly
-* Possibly use a simple file in order to make this work and develop thesaurus over time
-
-#### Steps to Take
-
-*People:* Carlos, Elli
-
-The TEI-Completer plugin is straightforward enough, so once our data/resources are all in github, it shouldn't be too much trouble to integrate them. Batch updating files probably warrants its own story.
 
 ### User Story 6: Images in IIP
 As the IIP PI and also as an IIP user, I would like to incorporate images into the display of an inscription.
