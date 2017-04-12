@@ -4,6 +4,29 @@ Starting in November 2016 IIP is moving into a phase of more intense development
 
 ## User Stories
 
+### User Story 2: Viewing Search results
+This is finished and has gone live. Some remaining things are: 
+
+* Data cleanup after new formatting is deployed to dev. Site will not look good until that is done, in order to move to production (Carlos, Elli and Gaia)
+* Proofread and spotcheck extensively 
+
+### User Story 4: Archiving IIP inscriptions
+As the IIP PI, I need to archive the corpus in the Brown Digital Repository so that it will be accessible, re-usable and preserved for the future. I also want to periodically add to or edit the corpus in light of new inscriptions or new information/errors.
+
+* Develop process for creating archival versions of the files that have no external dependencies
+* Develop scripts for ingesting Epidoc files into the BDR. Possibly use teiHeader metadata
+* Develop policy for ingesting new inscriptions on a regular basis (every 6 months?)
+* Develop policy for replacing inscriptions that have had to be udpated on a regular basis (every 6 months?)
+* Decide if and how to handle formatting for display in BDR or whether that is appropriate
+
+#### Steps to Take
+
+*People:* Joseph, Ann, Elli, Andrew?,
+
+Each of these is probably its own entire project, that require meetings and decisions before they can be timelined.
+* Joseph suggests that the publication and updating be handled by creating tagged git release branch at agreed  upon intervals. 
+* EM tells Joseph/Ben what features she wants from the teiHeader to be indexed.  Note that Carlos already indexes all of this and more, could take advantage of what he's already done.
+
 ### **DONE** User story 1: Editing Static Pages 
 
 As researchers who maintain this site, the PI and his graduate students/postdocs want to be able to easily edit the static "About" pages on the site. 
@@ -28,7 +51,7 @@ Total: about 6 hours, 3-4 afternoons, plus time for a lot of decisions to be mad
 
 __Estimate: 2-3 weeks. Mid-Late December.__
 
-### User Story 2: Viewing Search results
+### DONE User Story 2: Viewing Search results
 As users of this site (mostly people who read Hebrew, Greek and Latin), we would like to have a cleaner experience when presented with a list of search results. 
 
 * The formatting of the results, especially of the transcribed text should be accurate. 
@@ -52,7 +75,7 @@ Total: 5-6 hours, 3-4 afternoons.
 
 __Estimate: 1-2 weeks. Early December.__
 
-### User Story 3: Managing IIP inscriptions
+### DEMOTED User Story 3: Managing IIP inscriptions
 As the encoding  manager for IIP, I need to be able to manage finished work in a version control system and trigger indexing for new and old inscriptions
 
 * The version control system needs to be easy to access for contributors who are at Brown and also outside. (Ideally move to git from svn)
@@ -67,22 +90,6 @@ As the encoding  manager for IIP, I need to be able to manage finished work in a
 
 There are a lot of decisions to make design- and deployment-wise here, but this is the first thing we need to do to be able to accomplish a lot of these other stories, so it will likely be the first thing done in January, or concurrently with the other projects this fall. **Sprint starting Dec. 5: come up with plan for implementing this feature**
 
-### User Story 4: Archiving IIP inscriptions
-As the IIP PI, I need to archive the corpus in the Brown Digital Repository so that it will be accessible, re-usable and preserved for the future. I also want to periodically add to or edit the corpus in light of new inscriptions or new information/errors.
-
-* Develop process for creating archival versions of the files that have no external dependencies
-* Develop scripts for ingesting Epidoc files into the BDR. Possibly use teiHeader metadata
-* Develop policy for ingesting new inscriptions on a regular basis (every 6 months?)
-* Develop policy for replacing inscriptions that have had to be udpated on a regular basis (every 6 months?)
-* Decide if and how to handle formatting for display in BDR or whether that is appropriate
-
-#### Steps to Take
-
-*People:* Joseph, Ann, Elli, Andrew?,
-
-Each of these is probably its own entire project, that require meetings and decisions before they can be timelined.
-* Joseph suggests that the publication and updating be handled by creating tagged git release branch at agreed  upon intervals. 
-* EM tells Joseph/Ben what features she wants from the teiHeader to be indexed.  Note that Carlos already indexes all of this and more, could take advantage of what he's already done.
 
 ### User Story 5: Controlled Vocabularies in Oxygen
 As an IIP maintainer, I want to have a mechanism in Oxygen that allows encoders to pull controlled values from an external file without relying on the XML xi:include mechanism. I want to be able to edit the file without having to interact with the code repo, but preferably the data repo. I would like that file to function as a thesaurus. 
