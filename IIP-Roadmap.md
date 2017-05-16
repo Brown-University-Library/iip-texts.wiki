@@ -5,9 +5,9 @@ Starting in November 2016 IIP is moving into a phase of more intense development
 ## User Stories
 
 ### User Story 2: Viewing Search results
-This is finished and has gone live. Some remaining things are: 
+This is FINISHED and has GONE LIVE. Some remaining things are: 
 
-* Data cleanup after new formatting is deployed to dev. Site will not look good until that is done, in order to move to production (Carlos, Elli and Gaia)
+* Data cleanup after new formatting is deployed to dev. Site will not look good until that is done, in order to move to production (Carlos, Elli and Gaia) MOSTLY DONE.
 * Proofread and spotcheck extensively 
 
 ### User Story 5: Controlled Vocabularies in Oxygen
