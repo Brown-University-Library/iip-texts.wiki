@@ -93,14 +93,14 @@ the boxes in the Oxygen Author mode deal with the metadata.
     &lt;msitem&gt; element)
 
     The Summary description is a prose description of essential
-    information about the inscription. It is displayed at the top. Note
+    information about the inscription.  Note
     that the information in this description is also found in other
     parts of the xml file – in those places it is indexed and searched,
     not here.
 
     The format of the summary description is:
 
-    Place, Date. Object. Genre.
+    City, Date. Object. Genre.  [Note: the value of "City" is the content of the &lt;settlement&gt;]
 
     **Example:** Zoora, April 4, 417 CE. Tombstone. Epitaph.
 
@@ -118,28 +118,32 @@ is contained within this tag.
 
     This is chosen from a pull-down menu. Note that this is not the type
     or genre of inscription, but of the object upon which it is
-    inscribed (e.g. ossuary). The development of controlled vocabulary
-    for this field is in development.
+    inscribed (e.g. ossuary). These values are not a closed list; new values can be 
+added as needed by the project manager(s).
 
 -   *Material* (&lt;supportDesc&gt; within &lt;objectDesc&gt;).
 
     This pull-down menu operates much as the one above, with a two-level
-    hierarchical controlled vocabulary. The controlled vocabulary for
-    this field is in development.
+    hierarchical controlled vocabulary. These values are not a closed list; new values can be 
+added as needed by the project manager(s).
 
 -   *More Detail* (&lt;p&gt; within &lt;support&gt;).
 
     Any prose that is relevant to the type of object or its material.
     This field is not currently displayed. We do not use it often, but
     feel free to use it if there is something exceptional about the
-    object that it is helpful to share internally.
+    object that it is helpful to share internally. Please comment only on the object and its material.
 
 -   *Dimensions* (&lt;dimensions&gt;).
 
     All measurements for these three dimensions should be in
     **centimeters**. If no dimensions are indicated leave the field(s)
     blank. If the text you are using uses a different unit (e.g.
-    millimeters), make sure to convert it into centimeters.
+    millimeters), make sure to convert it into centimeters. If the object has 
+dimensions that vary along a single side, or is uneven, enter the minimum and maximum
+separated by a dash.
+
+  **Example:** 
 
 -   *Condition*
 
