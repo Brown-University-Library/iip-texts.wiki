@@ -140,10 +140,11 @@ added as needed by the project manager(s).
     **centimeters**. If no dimensions are indicated leave the field(s)
     blank. If the text you are using uses a different unit (e.g.
     millimeters), make sure to convert it into centimeters. If the object has 
-dimensions that vary along a single side, or is uneven, enter the minimum and maximum
-separated by a dash.
+    dimensions that vary along a single side, or is uneven, enter the minimum and maximum
+    separated by a dash.
 
-  **Example:** 
+    **Example:** &lt;height&gt;22-27&lt;/height&gt;
+    **Example:** &lt;width&gt;18&lt;/width&gt;
 
 -   *Condition*
 
@@ -178,8 +179,8 @@ separated by a dash.
 -   *How was this written* (&lt;handnote&gt; within &lt;handDesc&gt;)
 
     Select from the pull-down menu indicating the means by which the
-    inscription was made, e.g., chiseled or inset in a mosaic. The
-    controlled vocabulary for this field is in development.
+    inscription was made, e.g., chiseled or inset in a mosaic. Some of the most common values are
+    
 
 -   *Average dimensions of the letters* (another &lt;handnote&gt;
     within &lt;handDesc&gt;)
