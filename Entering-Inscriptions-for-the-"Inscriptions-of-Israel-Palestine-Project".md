@@ -168,8 +168,7 @@ added as needed by the project manager(s).
 -   *Columns and Written Lines* (attributes in &lt;layout&gt;
     in &lt;layoutDesc&gt;)
 
-    Enter the number of columns and lines of the inscription if known.
-    If not, leave the boxes blank.
+    Enter the number of columns and lines of the inscription.
 
 -   *More* detail (&lt;p&gt; in &lt;layout&gt;).
 
@@ -179,15 +178,15 @@ added as needed by the project manager(s).
 -   *How was this written* (&lt;handnote&gt; within &lt;handDesc&gt;)
 
     Select from the pull-down menu indicating the means by which the
-    inscription was made, e.g., chiseled or inset in a mosaic. Some of the most common values are
-    
+    inscription was made, e.g., chiseled or inset in a mosaic. Most inscriptions on stone or on ostraka are 
+    either inscribed or painted.  
 
 -   *Average dimensions of the letters* (another &lt;handnote&gt;
     within &lt;handDesc&gt;)
 
     Enter the average height of the letters, as **a range of cm
-    values**. If all the letters are the same, enter the same value in
-    both boxes.
+    values** in the "At Least" and "At Most" fields. If there is no variation, enter a single value in the 
+    "Quantity" field.
 
 -   *More detail* (&lt;p&gt; in &lt;handnote&gt;)
 
@@ -212,7 +211,9 @@ This section describes the history of the inscription.
 
 -   *Is this a fake?*
 
-    Except in very rare circumstances, the value will remain “Genuine”
+    Except in very rare circumstances, the value will remain “Genuine.”  
+    If you look at the XML, you will see an empty &gt;rs&lt; element if the inscription is genuine, and you will
+    see &gt;rs&lt;Fake&gt;/rs&lt; if the inscription is not genuine.
 
 -   *Place and Date of Origin* (&lt;origin&gt;)
 
