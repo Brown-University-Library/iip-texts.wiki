@@ -74,3 +74,14 @@ _Workplan_
 1. Add references to Epidoc Guidelines (URLs)
 1. Add references to relevant Github issues if they give rationale for encoding. (URLs)
 1. Add references to IIP inscriptions.  (IIP ID)
+
+## Other IIP Activity
+1. Schedule the semi-annual BDR ingestion of the IIP source files
+    1. Review and update script that creates archival versions of the files. Update Version number. Test.
+    1. Contact Joseph Rhoads to ingest the files.
+
+    Effort: EM about 5 hours. JR/BC need to schedule time
+
+1. JTEI paper submission from TEI2019 conference paper. Due March 5. 
+    
+     _People:_ GL, Andrew Creamer, EM. 
