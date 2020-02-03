@@ -1,12 +1,13 @@
-Home
-IIP Roadmap Winter Spring 2020
+- Home
 
-IIP Roadmap 2017 Spring Summer
+- IIP Roadmap Winter Spring 2020
 
-IIP Roadmap 2016 Fall
+- IIP Roadmap 2017 Spring Summer
 
-Configuring Oxygen with the IIP Add on for Authoring
+- IIP Roadmap 2016 Fall
 
-Entering Inscriptions for the "Inscriptions of Israel Palestine Project"
+- Configuring Oxygen with the IIP Add on for Authoring
 
-    Encoding Notes
+- Entering Inscriptions for the "Inscriptions of Israel Palestine Project"
+
+    - Encoding Notes
