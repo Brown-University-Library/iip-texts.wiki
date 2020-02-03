@@ -8,7 +8,7 @@ The IIP project uses Trello and issue tracking in the code and data github repos
 The search and browse interface and framework for IIP are stable at this point. The project is focussing work in two major areas. 
 * Continuing small additions and formatting adjustments to the current site, and regularization of the encoded inscriptions. 
 * Continuing work towards developing an interface for exploring  word lists, lemmatized concordances and other types of linguistic information. 
-* In preparation for Gaia Lembi's departure, reviewing the IIP encoding documentation to make sure that it is up to date. 
+* In preparation for Gaia Lembi's departure, reviewing and supplementing the IIP encoding documentation to make sure that it is up to date. 
 
 ## Linguistic Tools
 
@@ -54,5 +54,23 @@ _People_
 
 _Workplan_
 1. Work through Github issues in the iip-texts repository to clean up source files. 
+    * GL and EM. Try to hire a student for some very labor intensive and repetitious corrections in the Location metadata.
+1. Add CSS to handle markup correctly (mostly in IIP-texts issues, some in IIP-production issues)
+    1. Get help from Birkin in cases such as [[https://github.com/Brown-University-Library/iip-production/issues/55]] where a bug is introduced at the framework level which presents as an inscription display problem. 
+1. Create a test inscription which can contain the various types of editorial display we need to make testing easier. 
+    1. EM. about 5 hours
 
+## Encoding Documentation
 
+The existing encoding documentation is out of date. GL has been working with student encoders and can document a variety of features that were encountered recently, such as monograms and non-unicode glyphs. She can also work through the issues that we have been correcting in the iip-text repository, which represent inconsistencies in encoding of particular characters (e.g. punctuation, Greek number signs) or editorial features (e.g. different types of `<gap>` elements). Although it would be better for the documentation to be part of this wiki, it may make more sense to keep it in a Google Doc, as it will be easier for future managers and encoders to update as needed.
+
+_People_
+* Gaia Lembi (writing)
+* Elli Mylonas (advising and consulting)
+
+_Workplan_
+
+1. Go through old documentation to clean up and add obvious missing information
+1. Add references to Epidoc Guidelines (URLs)
+1. Add references to relevant Github issues if they give rationale for encoding. (URLs)
+1. Add references to IIP inscriptions.  (IIP ID)
