@@ -1,21 +1,22 @@
-
-```
-Note: for now, we have to use oXygen v. 16. This may change within a week. Download that version from https://www.oxygenxml.com/xml_editor/software_archive_editor.html
-```
-
+# Instructions for installing the add-on
 
 1. In Oxygen, open the “Help” dropdown menu, and go to “Install New Add-ons.” Once that is open, paste this URL into the box called "Show add-ons from:"  
-`http://cds.library.brown.edu/projects/iip/oxygen-addons/iip-authoring.xml`
+`www.jewishstudies.digitalscholarship.brown.edu/wp-content/uploads/xml/iip-authoring.xml` 
 
-Highlight “Inscriptions of Israel/Palestine Encoding Forms” and then click Install.
+2. Highlight “Inscriptions of Israel/Palestine Encoding Forms” and then click Install.
 
-1. Click through the licensing; you will be prompted to restart oXygen for the installation to be completed.
+3. Click through the licensing; you will be prompted to restart oXygen for the installation to be completed.
 
 Once you have followed these steps, you will have the latest version of the IIP EpiDoc templates, as well as access to the input form. You can check whether you have successfully downloaded the forms by opening the “Help” menu and clicking “Manage Add-Ons.” You should see the IIP encoding forms there.
 
+# Using the add-on
+
 To use the form, which includes dropdown menus that display the IIP controlled vocabularies and will directly input that material into the .xml document,
 
-1. Open a new document. When asked for a template, search for “IIP2017” in the Filter search box that appears at the top – this should bring up on the IIP templates folder. If it doesn’t appear after searching, you can find it by clicking on the “Framework templates” folder, then the “IIP2017” folder; the template should be in that
-1. Click on that in order to load the template. If this takes a moment, don’t panic! The template usually takes a few seconds to load.
-1. That’s it! You’ve now opened up the IIP template. You can now go ahead and fill out the relevant metadata in the form, as well as include a transcription at the bottom of the form.
-1. If you need to see the actual code of the inscription (i.e. the pointy brackets), click on the “Text” tab, located at the bottom of your display in oXygen.
+1. Open a new document. When asked for a template, search for “IIP2023” in the Filter search box that appears at the top – this should bring up on the IIP templates folder. If it doesn’t appear after searching, you can find it by clicking on the “Framework templates” folder, then the “IIP2023” folder; the template should be in that.
+
+2. Click on that in order to load the template. If this takes a moment, don’t panic! The template usually takes a few seconds to load.
+
+3. That’s it! You’ve now opened up the IIP template. You can now go ahead and fill out the relevant metadata in the form, as well as include a transcription at the bottom of the form.
+
+4. If you need to see the actual code of the inscription (i.e. the pointy brackets), click on the “Text” tab, located at the bottom of your display in oXygen.
